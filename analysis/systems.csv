@@ -1,0 +1,7 @@
+system,topology,trajectory
+wt,Pro105LeuUnmutShort-solv-sys.prmtop,unmutshortsim0.dcd
+wt,Pro105LeuUnmutShort-solv-sys.prmtop,unmutshortsim0-prod1cont.dcd
+wt,Pro105LeuUnmutShort-solv-sys.prmtop,unmutshortsim0-prod1contcont.dcd
+p105l,Pro105ThrMut-solv-sys.prmtop,mutshortsim0.dcd
+p105l,Pro105ThrMut-solv-sys.prmtop,mutshortsim0-prod1.dcd
+p105l,Pro105ThrMut-solv-sys.prmtop,mutshortsim0-prod1cont.dcd

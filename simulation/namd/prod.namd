@@ -1,0 +1,12 @@
+set system              Pro105LeuUnmutShort
+set input               equil
+set output              prod
+
+source                  common.namd
+
+bincoordinates          $input.coor
+binvelocities           $input.vel
+extendedSystem          $input.xsc
+outputName              $output
+
+run                     25000000

@@ -1,0 +1,7 @@
+system,trajectory,frames,start_ns,join_rmsd_A,step_rmsd_A
+wt,unmutshortsim0.dcd,2500,0.0,,1.244
+wt,unmutshortsim0-prod1cont.dcd,3011,50.0,1.287,1.22
+wt,unmutshortsim0-prod1contcont.dcd,3470,110.22,1.265,1.183
+p105l,mutshortsim0.dcd,2500,0.0,,1.087
+p105l,mutshortsim0-prod1.dcd,2250,50.0,1.202,1.076
+p105l,mutshortsim0-prod1cont.dcd,5250,95.0,1.213,1.134

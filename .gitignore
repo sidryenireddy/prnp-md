@@ -1,0 +1,17 @@
+*.dcd
+*.prmtop
+*.inpcrd
+*.coor
+*.vel
+*.xsc
+*.xst
+*.restart.*
+*.log
+simulation/prep/build/
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.DS_Store
