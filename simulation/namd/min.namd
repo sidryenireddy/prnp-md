@@ -1,0 +1,9 @@
+set system              Pro105LeuUnmutShort
+
+source                  common.namd
+source                  $build/cell.namd
+
+temperature             0
+outputName              min
+
+minimize                10000

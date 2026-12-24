@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: >-
+  Toward Precision RNA Therapeutics for Gerstmann-Sträussler-Scheinker Disease:
+  Structural Modeling and Molecular Dynamics of Prion Protein mRNA
+message: If you use this repository, please cite it and the associated paper.
+type: software
+authors:
+  - family-names: Yenireddy
+    given-names: Sidharth R.
+    affiliation: Academies of Loudoun
+repository-code: https://github.com/sidryenireddy/prnp-md
+doi: 10.5281/zenodo.25615951
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25615951
+    description: Concept DOI for the archived repository
+  - type: doi
+    value: 10.5281/zenodo.25614438
+    description: Molecular dynamics trajectories, topologies and coordinates
+abstract: >-
+  Starting RNA models, system preparation and NAMD configurations, trajectory
+  analysis code, and figure data for molecular dynamics simulations of
+  wild-type and P105L prion protein (PRNP) mRNA.
+keywords:
+  - PRNP
+  - prion
+  - Gerstmann-Sträussler-Scheinker disease
+  - mRNA
+  - RNA
+  - molecular dynamics
+preferred-citation:
+  type: article
+  title: >-
+    Toward Precision RNA Therapeutics for Gerstmann-Sträussler-Scheinker
+    Disease: Structural Modeling and Molecular Dynamics of Prion Protein mRNA
+  authors:
+    - family-names: Yenireddy
+      given-names: Sidharth R.
+      affiliation: Academies of Loudoun

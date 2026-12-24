@@ -1,0 +1,49 @@
+set build               ../prep/build/$system
+set temperature         310
+
+amber                   on
+parmfile                $build/$system-solv-sys.prmtop
+coordinates             $build/$system-solv-sys.pdb
+
+exclude                 scaled1-4
+1-4scaling              0.833333
+scnb                    2.0
+
+cutoff                  9.0
+switching               off
+pairlistdist            11.0
+stepspercycle           10
+pairlistsPerCycle       2
+
+PME                     yes
+PMEGridSpacing          1.0
+PMETolerance            1.0e-6
+
+timestep                2.0
+rigidBonds              all
+rigidTolerance          1.0e-8
+nonbondedFreq           1
+fullElectFrequency      2
+
+langevin                on
+langevinDamping         1.0
+langevinTemp            $temperature
+langevinHydrogen        off
+
+useGroupPressure        yes
+useFlexibleCell         yes
+useConstantArea         yes
+langevinPiston          on
+langevinPistonTarget    1.01325
+langevinPistonPeriod    200.0
+langevinPistonDecay     100.0
+langevinPistonTemp      $temperature
+
+outputEnergies          10000
+outputTiming            10000
+restartfreq             50000
+dcdfreq                 10000
+xstFreq                 10000
+binaryoutput            yes
+binaryrestart           yes
+wrapAll                 on

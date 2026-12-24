@@ -1,0 +1,10 @@
+set system              Pro105LeuUnmutShort
+
+source                  common.namd
+
+bincoordinates          min.coor
+extendedSystem          min.xsc
+temperature             $temperature
+outputName              equil
+
+run                     50000
